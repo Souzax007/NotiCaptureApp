@@ -1,43 +1,50 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# ── Dependências ──────────────────────────────────────────────────────────────
 node_modules/
 
-# Expo
+# ── Expo / Metro ──────────────────────────────────────────────────────────────
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+.metro-health-check*
 
-# Native
-.kotlin/
-*.orig.*
+# ── Pastas nativas geradas (expo prebuild / EAS reconstrói na nuvem) ──────────
+/ios
+/android
+
+# ── Chaves e certificados — NUNCA subir ───────────────────────────────────────
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
+*.pem
+*.keystore
 
-# Metro
-.metro-health-check*
+# ── Variáveis de ambiente locais ──────────────────────────────────────────────
+.env
+.env.*
+!.env.example
 
-# debug
+# ── Arquivos de build e cache ─────────────────────────────────────────────────
+build/
+.gradle/
+.kotlin/
+*.orig.*
+*.tsbuildinfo
+*.jsbundle
+*.hprof
+*.iml
+.cxx/
+local.properties
+
+# ── Logs npm / yarn ───────────────────────────────────────────────────────────
 npm-debug.*
 yarn-debug.*
 yarn-error.*
 
-# macOS
+# ── Sistema operacional ───────────────────────────────────────────────────────
 .DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-app-example
-
-# generated native folders
-/ios
-/android
+Thumbs.db
